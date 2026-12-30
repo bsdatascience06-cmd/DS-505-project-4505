@@ -17,3 +17,8 @@ venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app/app.py
 ```
+
+## Windows 11 One-Click Launch
+1. Clone this repository on Windows 11.
+2. Double-click `launch_dashboard.bat` (auto-creates venv on first run and opens the dashboard).
+3. Or run the PowerShell shortcut script to place an icon on your Desktop.
