@@ -1,0 +1,54 @@
+{
+  "best_model": "Random Forest",
+  "optimal_threshold": 0.319,
+  "best_metrics": {
+    "TP": 95,
+    "FP": 1,
+    "FN": 15,
+    "TN": 4889,
+    "Sensitivity": 0.8636363636363636,
+    "Sensitivity_CI": [
+      0.7871432478694177,
+      0.9155884355500993
+    ],
+    "Specificity": 0.9997955010224949,
+    "Specificity_CI": [
+      0.9988424653360035,
+      0.999963899996865
+    ],
+    "PPV": 0.9895833333333334,
+    "PPV_CI": [
+      0.9433338237728423,
+      0.9981588297831837
+    ],
+    "NPV": 0.9969412724306689,
+    "NPV_CI": [
+      0.9949591676095667,
+      0.9981454468926251
+    ],
+    "F1": 0.9223300970873787,
+    "PR_AUC": 0.9371659805247656,
+    "ROC_AUC": 0.9692823944971184,
+    "ROC_AUC_CI": [
+      0.93247632402804,
+      0.9896654146371372
+    ],
+    "Cohen_Kappa": 0.9207041471731029,
+    "Kappa_Interpretation": "Almost Perfect"
+  },
+  "features": [
+    "litres",
+    "amount_pkr",
+    "distance_from_home_km",
+    "mins_since_last_tx",
+    "tx_count_1h",
+    "hour",
+    "day_of_week",
+    "customer_segment",
+    "fuel_type",
+    "card_type",
+    "payment_method",
+    "is_new_station",
+    "is_night_tx"
+  ]
+}
